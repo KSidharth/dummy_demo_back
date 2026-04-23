@@ -162,3 +162,4 @@ backend/
 - Rotate API keys and database credentials periodically
 - In production, run behind a reverse proxy (NGINX, Cloudflare) with rate limiting enabled
 - Enable HTTPS/TLS for all external API communication
+- Devolped using SDLC
