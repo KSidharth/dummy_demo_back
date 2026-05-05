@@ -23,3 +23,4 @@ venv/
 .pnpm-debug.log*
 coverage/
 .cache/
+.sdlc/state/
